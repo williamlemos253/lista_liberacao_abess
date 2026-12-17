@@ -81,3 +81,4 @@ ss2.us
 indeed.com
 br.pinterest.com
 pinterest.com
+banco.bradesco
